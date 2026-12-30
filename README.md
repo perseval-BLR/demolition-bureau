@@ -14,6 +14,8 @@
 
 It downloads the game itself, 3.2 GB.
 
+Prefer an archive with no installation? [itch.io](https://discosamovar.itch.io/demolition-bureau) (3.3 GB) or [Game Jolt](https://gamejolt.com/games/demolition-bureau/1141829) (3 GB).
+
 - Four maps, 16 ways to bring a house down, three disasters, a sandbox
 - English and Russian
 - Windows 10 or 11 and a graphics card with DirectX 12
