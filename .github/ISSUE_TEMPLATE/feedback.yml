@@ -1,0 +1,22 @@
+name: Bug or feedback / Ошибка или отзыв
+description: Something broke, or how the demo runs on your PC / Что-то сломалось или как демо идёт у вас
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Что случилось?
+      description: Map, what you did, what went wrong. A screenshot helps. / Карта, что делали, что пошло не так. Скриншот поможет.
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card / Видеокарта
+      placeholder: RTX 3060, RX 7800 XT, Arc B580
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: Processor, memory, Windows / Процессор, память, Windows
+      placeholder: Ryzen 5 5600, 16 GB, Windows 11
