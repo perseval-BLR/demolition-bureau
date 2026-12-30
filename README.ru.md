@@ -8,7 +8,7 @@
 
 ## Бесплатное демо
 
-### [Скачать установщик (3 МБ)](https://github.com/perseval-BLR/demolition-bureau/releases/latest/download/DemolitionBureau-Demo-Setup.exe)
+### [Скачать установщик (6 МБ)](https://github.com/perseval-BLR/demolition-bureau/releases/latest/download/DemolitionBureau-Demo-Setup.exe)
 
 Саму игру, 3,2 ГБ, он докачает сам.
 
