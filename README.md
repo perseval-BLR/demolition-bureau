@@ -1,6 +1,8 @@
 # Demolition Bureau
 
-[Website](https://discosamovar.com/bureau/) · [Trailer](https://youtu.be/S3q4nFZN8WY) · [YouTube channel](https://www.youtube.com/@perseval_BLR) · [Support on Boosty](https://boosty.to/perseval) · [Русская версия](README.ru.md)
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval/donate) [![Support the project](https://img.shields.io/badge/Support_the_project-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/perseval)
+
+[Website](https://discosamovar.com/bureau/) · [Trailer](https://youtu.be/S3q4nFZN8WY) · [YouTube channel](https://www.youtube.com/@perseval_BLR) · [Русская версия](README.ru.md)
 
 **Bring the house down. Leave the machine next to it alone.** A demolition game where nothing is pre-recorded: you choose the method, physics does the rest.
 
